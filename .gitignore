@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+credentials.json
+token.pickle
+*.pickle
+*.log
+.DS_Store
