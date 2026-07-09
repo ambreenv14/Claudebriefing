@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Rivera — Content Creator Portfolio</title>
+<meta name="description" content="Content creator portfolio — videos, brand collabs, and stats.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a href="#top" class="logo">ALEX<span>.</span>RIVERA</a>
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#stats">Stats</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="btn btn-small">Work With Me</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Content Creator · Lifestyle &amp; Tech</p>
+    <h1>Hi, I'm Alex Rivera.<br>I make videos people <span class="highlight">actually finish.</span></h1>
+    <p class="hero-sub">Editorial, punchy, and platform-native content for YouTube, TikTok, and Instagram — built to grow audiences and move product.</p>
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-primary">See My Work</a>
+      <a href="#contact" class="btn btn-outline">Book a Collab</a>
+    </div>
+    <div class="hero-socials">
+      <a href="#" aria-label="YouTube">YouTube</a>
+      <a href="#" aria-label="TikTok">TikTok</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="X">X</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="stat">
+    <span class="stat-num" data-target="482000">0</span>
+    <span class="stat-label">Total Followers</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num" data-target="18500000">0</span>
+    <span class="stat-label">Monthly Views</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num" data-target="6" data-suffix="%">0</span>
+    <span class="stat-label">Avg. Engagement Rate</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num" data-target="45">0</span>
+    <span class="stat-label">Brand Collaborations</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-media" aria-hidden="true">
+    <div class="avatar-placeholder">Photo</div>
+  </div>
+  <div class="about-copy">
+    <p class="eyebrow">About</p>
+    <h2>Storytelling first. Metrics second — but never ignored.</h2>
+    <p>I'm a full-time content creator with 5+ years of experience building audiences on YouTube, TikTok, and Instagram. I specialize in short-form storytelling, product reviews, and lifestyle vlogging that feels native to each platform instead of copy-pasted across them.</p>
+    <p>I've partnered with brands ranging from indie startups to household names, always focused on one thing: content that people want to watch, not skip.</p>
+    <ul class="about-tags">
+      <li>Short-Form Video</li>
+      <li>Long-Form YouTube</li>
+      <li>Product Reviews</li>
+      <li>UGC</li>
+      <li>Photography</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FEATURED WORK -->
+<section class="work" id="work">
+  <p class="eyebrow center">Featured Work</p>
+  <h2 class="center">Selected Projects</h2>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="youtube">YouTube</button>
+    <button class="filter-btn" data-filter="tiktok">TikTok</button>
+    <button class="filter-btn" data-filter="brand">Brand Collab</button>
+  </div>
+
+  <div class="work-grid" id="workGrid">
+    <article class="work-card" data-cat="youtube">
+      <div class="thumb">16:9 Thumbnail</div>
+      <div class="work-info">
+        <h3>Project Title One</h3>
+        <p>YouTube · Long-form review</p>
+      </div>
+    </article>
+    <article class="work-card" data-cat="tiktok">
+      <div class="thumb thumb-vertical">9:16 Thumbnail</div>
+      <div class="work-info">
+        <h3>Project Title Two</h3>
+        <p>TikTok · Short-form</p>
+      </div>
+    </article>
+    <article class="work-card" data-cat="brand">
+      <div class="thumb">Brand Photo</div>
+      <div class="work-info">
+        <h3>Brand Campaign Name</h3>
+        <p>Brand Collab · Sponsored</p>
+      </div>
+    </article>
+    <article class="work-card" data-cat="youtube">
+      <div class="thumb">16:9 Thumbnail</div>
+      <div class="work-info">
+        <h3>Project Title Three</h3>
+        <p>YouTube · Vlog</p>
+      </div>
+    </article>
+    <article class="work-card" data-cat="tiktok">
+      <div class="thumb thumb-vertical">9:16 Thumbnail</div>
+      <div class="work-info">
+        <h3>Project Title Four</h3>
+        <p>TikTok · Trend piece</p>
+      </div>
+    </article>
+    <article class="work-card" data-cat="brand">
+      <div class="thumb">Brand Photo</div>
+      <div class="work-info">
+        <h3>Brand Campaign Name Two</h3>
+        <p>Brand Collab · UGC package</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section class="brands">
+  <p class="eyebrow center">Brands I've Worked With</p>
+  <div class="brand-row">
+    <span>BRAND ONE</span>
+    <span>BRAND TWO</span>
+    <span>BRAND THREE</span>
+    <span>BRAND FOUR</span>
+    <span>BRAND FIVE</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <p class="eyebrow center">Services</p>
+  <h2 class="center">How We Can Work Together</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>Sponsored Content</h3>
+      <p>Dedicated videos or posts integrating your product natively into my regular content.</p>
+    </div>
+    <div class="service-card">
+      <h3>UGC Packages</h3>
+      <p>Raw, authentic content shot for your own paid ads and social channels.</p>
+    </div>
+    <div class="service-card">
+      <h3>Brand Ambassadorships</h3>
+      <p>Ongoing partnerships across multiple pieces of content over weeks or months.</p>
+    </div>
+    <div class="service-card">
+      <h3>Event Coverage</h3>
+      <p>On-site content creation, photography, and same-day short-form recaps.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <p class="eyebrow center">What Brands Say</p>
+  <div class="testimonial-grid">
+    <blockquote>
+      <p>"Alex delivered content that outperformed our in-house creative by 3x. Easy to work with and always on time."</p>
+      <cite>— Marketing Lead, Brand One</cite>
+    </blockquote>
+    <blockquote>
+      <p>"One of the few creators who actually understands platform-native storytelling. Would work together again in a heartbeat."</p>
+      <cite>— Brand Partnerships, Brand Two</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <p class="eyebrow center">Get In Touch</p>
+  <h2 class="center">Let's create something people finish watching.</h2>
+  <p class="center contact-sub">For collabs, sponsorships, or press inquiries — reach out below.</p>
+
+  <form class="contact-form" id="contactForm">
+    <div class="form-row">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+    </div>
+    <input type="text" name="subject" placeholder="Subject">
+    <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+    <button type="submit" class="btn btn-primary">Send Message</button>
+    <p class="form-note" id="formNote"></p>
+  </form>
+
+  <div class="contact-direct">
+    <p>Or email directly: <a href="mailto:hello@example.com">hello@example.com</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-logo">ALEX<span>.</span>RIVERA</div>
+  <div class="footer-socials">
+    <a href="#">YouTube</a>
+    <a href="#">TikTok</a>
+    <a href="#">Instagram</a>
+    <a href="#">X</a>
+  </div>
+  <p class="footer-note">© <span id="year"></span> Alex Rivera. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
