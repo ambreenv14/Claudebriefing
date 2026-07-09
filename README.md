@@ -10,7 +10,7 @@ A single-page, no-build-step portfolio site for a content creator. Just plain HT
 
 ## Customizing
 
-1. **Name & bio** — edit the text in `index.html` (hero, about, footer sections all say "Alex Rivera" — find & replace).
+1. **Name & bio** — edit the text in `index.html` (hero, about, footer sections).
 2. **Colors** — change the `--accent`, `--accent-2`, `--bg` variables at the top of `styles.css`.
 3. **Photos/thumbnails** — replace the placeholder `<div class="thumb">` / `.avatar-placeholder` blocks with `<img>` tags pointing to your real images.
 4. **Stats** — update the `data-target` values on `.stat-num` elements in the Stats section.
