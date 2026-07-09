@@ -133,6 +133,12 @@ p { color: var(--text-dim); }
   padding-top: 0;
   padding-bottom: 4rem;
 }
+.stats-intro {
+  grid-column: 1 / -1;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
 .stat {
   background: var(--surface);
   border: 1px solid var(--border);
